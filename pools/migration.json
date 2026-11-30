@@ -2,6 +2,9 @@
     {
         "old": "ethereum/v3/0x9ed5175aecb6653c1bdaa19793c16fd74fbeeb37",
         "new": "ethereum/v3/0xB2feD80348b075f0683fa5153F66e37618ca3425",
+        "gauges": [
+            "0xd5a0eb558d62780b10ecc202d0049b89f6145073"
+        ],
         "_metadata": {
             "old": "Surge tETH-Lido wstETH",
             "new": "0xFF-tETH-waEthLidowstETH"
@@ -10,6 +13,9 @@
     {
         "old": "base/v3/0x2be9d6899432e988a8b71eb80ee29a49521e2cba",
         "new": "base/v3/0xc1D4D6608D346a3aCBF1614881A8C11564143970",
+        "gauges": [
+            "0x5b0ceddf480846b123a61732297aaa2e4388e93e"
+        ],
         "_metadata": {
             "old": "tETH-waBaswstETH",
             "new": "0xFF-tETH-waBaswstETH"
@@ -18,6 +24,9 @@
     {
         "old": "ethereum/v3/0xdaba3d8ccf79ef289a7e2dbce51871b39ea445a2",
         "new": "ethereum/v3/0xfbdC1B996B4A0AF6F2A049d3AA4a960099dEa1e9",
+        "gauges": [
+            "0xdbd4dd2d5e0b927022c2be8d493f20e79e60c2e7"
+        ],
         "_metadata": {
             "old": "80TREE-20AavePrimeWETH",
             "new": "0xFF-80TREE-20waEthWETH"
@@ -34,6 +43,9 @@
     {
         "old": "ethereum/v3/0x1ea5870f7c037930ce1d5d8d9317c670e89e13e3",
         "new": "ethereum/v3/0x28B0149Ab244562d2F8d50d988179256196157d4",
+        "gauges": [
+            "0x62a66eb9abf7a788f48d0ce7c0c065df9e09da19"
+        ],
         "_metadata": {
             "old": "rETH-waEthWETH",
             "new": "0xFF-waEthLidowstETH-rETH"
@@ -42,6 +54,9 @@
     {
         "old": "ethereum/v3/0x1535d7ca00323aa32bd62aeddf7ca651e4b95966",
         "new": "ethereum/v3/0x16B14c92bC1926D64a5Ded68528A5135E4C00d23",
+        "gauges": [
+            "0x2f534f93928b99a4759a5c6a75a61b34132a06ff"
+        ],
         "_metadata": {
             "old": "80ALCX-20WETH",
             "new": "0xFF-80ALCX-20WETH"
@@ -74,6 +89,9 @@
     {
         "old": "base/v3/0x19e3e19945e7fd2a7856824c595981c7fe450bb5",
         "new": "base/v3/0x4D81A370dDFc086274f7F73738dBf0CAfAa6ee4c",
+        "gauges": [
+            "0xca66072ca2d7c3af6f44f4d4d29eb9e088a2df79"
+        ],
         "_metadata": {
             "old": "80PRL-20WETH",
             "new": "0xFF-80PRL-20WETH"
@@ -82,6 +100,9 @@
     {
         "old": "ethereum/v3/0x1846c6cbe0d433e152fa358e5ff27968e18bce7c",
         "new": "ethereum/v3/0xbF596e932c2476165264b211eF8D6f4574a9a1A6",
+        "gauges": [
+            "0x30fb447441195a5b72a382ef14c5865c0fc1a9aa"
+        ],
         "_metadata": {
             "old": "80PRL-20WETH",
             "new": "0xFF-80PRL-20WETH"
@@ -90,6 +111,9 @@
     {
         "old": "ethereum/v2/0xf16aee6a71af1a9bc8f56975a4c2705ca7a782bc",
         "new": "ethereum/v3/0x16B14c92bC1926D64a5Ded68528A5135E4C00d23",
+        "gauges": [
+            "0x183d73da7adc5011ec3c46e33bb50271e59ec976"
+        ],
         "_metadata": {
             "old": "20WETH-80ALCX",
             "new": "0xFF-80ALCX-20WETH"
@@ -106,6 +130,9 @@
     {
         "old": "ethereum/v2/0xa6f548df93de924d73be7d25dc02554c6bd66db5",
         "new": "ethereum/v3/0x13bbD3c5F5135fb44fF4456E7A83efE772666665",
+        "gauges": [
+            "0x4e3c048be671852277ad6ce29fd5207aa12fabff"
+        ],
         "_metadata": {
             "old": "B-50WBTC-50WETH",
             "new": "0xFF-WBTC-WETH"
@@ -114,33 +141,12 @@
     {
         "old": "ethereum/v2/0x96646936b91d6b9d7d0c47c496afbf3d6ec7b6f8",
         "new": "ethereum/v3/0xf9Fb50e22b6ab11A3ce278317bD58348c46398F3",
+        "gauges": [
+            "0x9ab7b0c7b154f626451c9e8a68dc04f58fb6e5ce"
+        ],
         "_metadata": {
             "old": "B-50USDC-50WETH",
             "new": "0xFF-WETH-USDC"
-        }
-    },
-    {
-        "old": "base/v2/0x97a3ece859d9c1c41e225fbd6f10359dae7a73c9",
-        "new": "base/v3/0x9c5040E90623486043019bf5DEBdc8Af82488DAa",
-        "_metadata": {
-            "old": "ECLP-WETH-USDC-dyn",
-            "new": "WETH-USDC"
-        }
-    },
-    {
-        "old": "base/v2/0x2c0ea123a2c7e2175f8204a8ff2a37187eed24ff",
-        "new": "base/v3/0x9c5040E90623486043019bf5DEBdc8Af82488DAa",
-        "_metadata": {
-            "old": "ECLP-WETH-USDC-dyn",
-            "new": "WETH-USDC"
-        }
-    },
-    {
-        "old": "base/v2/0x8670583bf7106c0cf850552c027ffa2c21be0607",
-        "new": "base/v3/0x9c5040E90623486043019bf5DEBdc8Af82488DAa",
-        "_metadata": {
-            "old": "ECLP-WETH-USDC-dyn",
-            "new": "WETH-USDC"
         }
     },
     {
@@ -162,6 +168,9 @@
     {
         "old": "ethereum/v3/0x57c23c58b1d8c3292c15becf07c62c5c52457a42",
         "new": "ethereum/v3/0xb395a64a3780cbe516e484cc65dd42f6e17f1f81",
+        "gauges": [
+            "0x70a1c01902dab7a45dca1098ca76a8314dd8adba"
+        ],
         "_metadata": {
             "old": "osETH-waWETH",
             "new": "0xFF-waEthWETH-osETH"
@@ -170,6 +179,9 @@
     {
         "old": "ethereum/v3/0x85b2b559bc2d21104c4defdd6efca8a20343361d",
         "new": "ethereum/v3/0xa609c62d6fc1f041e68844a85e14add75430f678",
+        "gauges": [
+            "0x9fdd52efeb601e4bc78b89c6490505b8ac637e9f"
+        ],
         "_metadata": {
             "old": "Aave GHO/USDT/USDC",
             "new": "0xFF-Aave Prime GHO-waEthU"
@@ -178,6 +190,7 @@
     {
         "old": "ethereum/v2/0x3de27efa2f1aa663ae5d458857e731c129069f29",
         "new": "ethereum/v3/0x2499de6f678e4e3027d3ba52ab0642c2a2a3fcb7",
+        "aaveStakeToken": "0x9eDA81C21C273a82BE9Bbc19B6A6182212068101",
         "_metadata": {
             "old": "20wstETH-80AAVE",
             "new": "0xFF-80AAVE-20wstETH"
@@ -186,6 +199,9 @@
     {
         "old": "ethereum/v2/0x8353157092ed8be69a9df8f95af097bbf33cb2af",
         "new": "ethereum/v3/0xa609c62d6fc1f041e68844a85e14add75430f678",
+        "gauges": [
+            "0xf720e9137baa9c7612e6ca59149a5057ab320cfa"
+        ],
         "_metadata": {
             "old": "GHO/USDT/USDC",
             "new": "0xFF-Aave Prime GHO-waEthU"
@@ -194,17 +210,12 @@
     {
         "old": "ethereum/v2/0x1d13531bf6344c102280ce4c458781fbf14dad14",
         "new": "ethereum/v3/0xB2feD80348b075f0683fa5153F66e37618ca3425",
+        "gauges": [
+            "0xf697535848b535900c76f70f1e36ec3985d27862"
+        ],
         "_metadata": {
             "old": "tETH/wstETH",
             "new": "0xFF-tETH-waEthLidowstETH"
-        }
-    },
-    {
-        "old": "ethereum/v2/0xf01b0684c98cd7ada480bfdf6e43876422fa1fc1",
-        "new": "ethereum/v3/0x4fb4de257058a0b2bcc791f3fad7d59caa221080",
-        "_metadata": {
-            "old": "ECLP-wstETH-wETH",
-            "new": "0xFF-wstETH-WETH"
         }
     }
 ]
