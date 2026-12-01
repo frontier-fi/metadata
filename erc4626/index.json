@@ -169,7 +169,8 @@
         "readMoreURL": "https://docs.euler.finance/concepts/core/evc",
         "addresses": {
             "143": [
-                "0xe1bca19baa63894d374578320551633320436523"
+                "0xe1bca19baa63894d374578320551633320436523",
+                "0x7e4408ef7091260882483ee104a164b8f05aa594"
             ],
             "43114": [
                 "0x5030183b3dd0105d69d7d45595c120fc4b542ec3",
