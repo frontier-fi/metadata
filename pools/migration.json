@@ -23,13 +23,13 @@
     },
     {
         "old": "ethereum/v3/0xdaba3d8ccf79ef289a7e2dbce51871b39ea445a2",
-        "new": "ethereum/v3/0xfbdC1B996B4A0AF6F2A049d3AA4a960099dEa1e9",
+        "new": "ethereum/v3/0x35ea946fc1e12a716b92DE6212d51396FB492B65",
         "gauges": [
             "0xdbd4dd2d5e0b927022c2be8d493f20e79e60c2e7"
         ],
         "_metadata": {
             "old": "80TREE-20AavePrimeWETH",
-            "new": "0xFF-80TREE-20waEthWETH"
+            "new": "0xFF-80TREE-20waEthLidoWET"
         }
     },
     {
@@ -129,13 +129,13 @@
     },
     {
         "old": "ethereum/v2/0xa6f548df93de924d73be7d25dc02554c6bd66db5",
-        "new": "ethereum/v3/0x13bbD3c5F5135fb44fF4456E7A83efE772666665",
+        "new": "ethereum/v3/0x2114b89bc867a6e143954e154f7114359bdd51a7",
         "gauges": [
             "0x4e3c048be671852277ad6ce29fd5207aa12fabff"
         ],
         "_metadata": {
             "old": "B-50WBTC-50WETH",
-            "new": "0xFF-WBTC-WETH"
+            "new": "0xFF-waEthWETH-WBTC"
         }
     },
     {
@@ -216,6 +216,28 @@
         "_metadata": {
             "old": "tETH/wstETH",
             "new": "0xFF-tETH-waEthLidowstETH"
+        }
+    },
+    {
+        "old": "ethereum/v2/0x0b09dea16768f0799065c475be02919503cb2a35",
+        "new": "ethereum/v3/0x73E526951ad640FF831feAF5c0Faa146Dd52C652",
+        "gauges": [
+            "0x4ca6ac0509e6381ca7cd872a6cdc0fbf00600fa1"
+        ],
+        "_metadata": {
+            "old": "B-60WETH-40DAI",
+            "new": "0xFF-DAI-waEthWETH"
+        }
+    },
+    {
+        "old": "base/v3/0x7ab124ec4029316c2a42f713828ddf2a192b36db",
+        "new": "base/v3/0x79B9f0F0d0F51e064F544F18145Fe0c94E925De1",
+        "gauges": [
+            "0x70db188e5953f67a4b16979a2cea26248b315401"
+        ],
+        "_metadata": {
+            "old": "Aave USDC-Aave GHO",
+            "new": "0xFF-waBasGHO-waBasUSDC"
         }
     }
 ]
