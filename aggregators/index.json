@@ -5,9 +5,20 @@
         "logo": "1inch.png",
         "url": "https://1inch.io",
         "addresses": {
-            "1": ["0x111116056aD60f0f4Fb52d60852F9acD2fAFCA11"],
-            "143": ["0x111116056aD60f0f4Fb52d60852F9acD2fAFCA11"],
-            "8453": ["0x111116056aD60f0f4Fb52d60852F9acD2fAFCA11"]
+            "1": [
+                "0x111116056aD60f0f4Fb52d60852F9acD2fAFCA11",
+                "0x111111125421cA6dc452d289314280a0f8842A65",
+                "0x1111111254EEB25477B68fb85Ed929f73A960582"
+            ],
+            "143": [
+                "0x111116056aD60f0f4Fb52d60852F9acD2fAFCA11",
+                "0x111111125421cA6dc452d289314280a0f8842A65"
+            ],
+            "8453": [
+                "0x111116056aD60f0f4Fb52d60852F9acD2fAFCA11",
+                "0x111111125421cA6dc452d289314280a0f8842A65",
+                "0x1111111254EEB25477B68fb85Ed929f73A960582"
+            ]
         }
     },
     {
@@ -16,9 +27,64 @@
         "logo": "kyberswap.png",
         "url": "https://kyberswap.com",
         "addresses": {
-            "1": ["0x8F10B468b06c6FD214B65F87778827F7D113f996"],
-            "143": ["0x8F10B468b06c6FD214B65F87778827F7D113f996"],
-            "8453": ["0x8F10B468b06c6FD214B65F87778827F7D113f996"]
+            "1": [
+                "0x8F10B468b06c6FD214B65F87778827F7D113f996",
+                "0x6131B5fae19EA4f9D964eAc0408E4408b66337b5"
+            ],
+            "143": [
+                "0x8F10B468b06c6FD214B65F87778827F7D113f996",
+                "0x6131B5fae19EA4f9D964eAc0408E4408b66337b5"
+            ],
+            "8453": [
+                "0x8F10B468b06c6FD214B65F87778827F7D113f996",
+                "0x6131B5fae19EA4f9D964eAc0408E4408b66337b5"
+            ]
+        }
+    },
+    {
+        "id": "aggregator_cowswap",
+        "name": "CoW Swap",
+        "logo": "cowswap.png",
+        "url": "https://swap.cow.fi",
+        "addresses": {
+            "1": ["0x9008D19f58AAbD9eD0D60971565AA8510560ab41"],
+            "8453": ["0x9008D19f58AAbD9eD0D60971565AA8510560ab41"]
+        }
+    },
+    {
+        "id": "aggregator_lifi",
+        "name": "LI.FI",
+        "logo": "lifi.png",
+        "url": "https://li.fi",
+        "addresses": {
+            "1": ["0x1231DEB6f5749EF6cE6943a275A1D3E7486F4EaE"],
+            "143": ["0x026F252016A7C47CDEf1F05a3Fc9E20C92a49C37"],
+            "8453": ["0x1231DEB6f5749EF6cE6943a275A1D3E7486F4EaE"]
+        }
+    },
+    {
+        "id": "aggregator_0x",
+        "name": "0x",
+        "logo": "0x.png",
+        "url": "https://0x.org",
+        "addresses": {
+            "1": [
+                "0x0000000000001fF3684f28c67538d4D072C22734",
+                "0xDef1C0ded9bec7F1a1670819833240f027b25EfF"
+            ],
+            "143": ["0x0000000000001fF3684f28c67538d4D072C22734"],
+            "8453": [
+                "0x0000000000001fF3684f28c67538d4D072C22734",
+                "0xDef1C0ded9bec7F1a1670819833240f027b25EfF"
+            ]
+        }
+    },
+    {
+        "id": "aggregator_dirol",
+        "name": "Dirol",
+        "logo": "dirol.png",
+        "addresses": {
+            "143": ["0x646462f4d0168A94fE1884c8ae82148a3618A18d"]
         }
     }
 ]

@@ -52,13 +52,14 @@ type PoolMeta = {
 
 ## Aggregators
 
-Aggregators are used to tag swaps in a pool's activity log in the frontend. A swap is tagged when, in the swap's
-transaction, one of the aggregator's addresses on the pool's chain transferred tokens into the vault
-(`0xFF00009C1A83Ec25434522ef355b99e9a70000FF`).
+Aggregators are used to tag swaps in a pool's activity log in the frontend, including multi-hop meta-aggregation chains
+(e.g. `LI.FI → 1inch` or `CoW Swap → KyberSwap`). A swap is attributed to each matching aggregator found along its
+execution call path to the vault (`0xFF00009C1A83Ec25434522ef355b99e9a70000FF`), ordered from outermost router/settlement
+contract to innermost executor. When a call trace is unavailable, attribution falls back to the transaction target
+(`tx.to`) and token transfer senders into the vault.
 
-These are usually the aggregator's executor contracts, not its router or the transaction sender. To find one, open an
-aggregator-routed swap on a block explorer and look at the token transfer whose recipient is the vault: its sender is
-the address to add.
+List both the aggregator's router/settlement entrypoints and its vault-facing executor contracts per chain so direct
+swaps and meta-aggregated routes are attributed accurately.
 
 ### Adding or updating an aggregator
 
@@ -70,7 +71,7 @@ type Aggregator = {
     name: string;
     logo: string; // File name of the logo in aggregators/images, e.g. `1inch.png`. Shared across all chains.
     url?: string; // The aggregator's website.
-    addresses: Record<string, string[]>; // Chain ID -> addresses that transfer tokens into the vault on that chain.
+    addresses: Record<string, string[]>; // Chain ID -> router, settlement, and vault-executor addresses on that chain.
 };
 ```
 
