@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://balancer.fi/aggregators.json",
   "title": "Aggregators",
-  "description": "Swap aggregators and, per chain, the addresses that transfer tokens into the vault on their behalf",
+  "description": "Swap aggregators and, per chain, their router, settlement, and vault-executor addresses",
   "type": "array",
   "items": {
     "type": "object",
@@ -23,7 +23,7 @@
         "type": "string"
       },
       "addresses": {
-        "description": "Chain ID -> addresses that transfer tokens into the vault for this aggregator's swaps",
+        "description": "Chain ID -> router, settlement, and vault-executor addresses for this aggregator on that chain",
         "type": "object",
         "patternProperties": {
           "^[0-9]+$": {
