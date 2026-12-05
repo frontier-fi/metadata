@@ -86,5 +86,14 @@
         "addresses": {
             "143": ["0x646462f4d0168A94fE1884c8ae82148a3618A18d"]
         }
+    },
+    {
+        "id": "aggregator_relay",
+        "name": "Relay",
+        "logo": "relay.png",
+        "url": "https://relay.link",
+        "addresses": {
+            "8453": ["0x0729E2a4716d9f7dD17858d5d504426D228697f7"]
+        }
     }
 ]
