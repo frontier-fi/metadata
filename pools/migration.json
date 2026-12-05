@@ -42,13 +42,13 @@
     },
     {
         "old": "ethereum/v3/0x1ea5870f7c037930ce1d5d8d9317c670e89e13e3",
-        "new": "ethereum/v3/0x28B0149Ab244562d2F8d50d988179256196157d4",
+        "new": "ethereum/v3/0x3eC85f3E2A9C011b333be60a8461337b03Cc5e63",
         "gauges": [
             "0x62a66eb9abf7a788f48d0ce7c0c065df9e09da19"
         ],
         "_metadata": {
             "old": "rETH-waEthWETH",
-            "new": "0xFF-waEthLidowstETH-rETH"
+            "new": "0xFF-waEthWETH-rETH"
         }
     },
     {
