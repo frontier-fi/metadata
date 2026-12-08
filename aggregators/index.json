@@ -95,5 +95,47 @@
         "addresses": {
             "8453": ["0x0729E2a4716d9f7dD17858d5d504426D228697f7"]
         }
+    },
+    {
+        "id": "aggregator_enso",
+        "name": "Enso",
+        "logo": "enso.png",
+        "url": "https://enso.build",
+        "addresses": {
+            "1": [
+                "0xF75584eF6673aD213a685a1B58Cc0330B8eA22Cf",
+                "0x4Fe93ebC4Ce6Ae4f81601cC7Ce7139023919E003",
+                "0xbedFAC7488DCcAAFdD66d1D7D56349780Fe0477e",
+                "0x80EbA3855878739F4710233A8a19d89Bdd2ffB8E",
+                "0x7d585B0e27BBb3D981b7757115EC11F47c476994",
+                "0xbF7773Ad9d1aBCC0a01981e3bff7E6408a775939",
+                "0x46d0fF229e0a0eA5c4DCc639Ce8f5Cf75967122d",
+                "0x66a6dA113AeE7cc1682e41599fFC2d2f492FaB88",
+                "0x24654fF626B73B276c846459d0bD83ef9271B166",
+                "0x21c056a4578f36dAF7A7c0181eCa93e53EB75e6A"
+            ],
+            "143": [
+                "0xCfBAa9Cfce952Ca4F4069874fF1Df8c05e37a3c7",
+                "0x0d14f7c957bd15f5Bec423F9b1B51E122D90Fc76",
+                "0xc6a85231F6F67d7Bf89f0B2e0C8Fe3Cc7c82Fe3b",
+                "0xbe0adcC42632df829eD70dfA40D488939D886ACf",
+                "0xBd1526Eef90712F875f9bf5BE7EF8Ddb4eBb2429",
+                "0x8C2A814789649Fe0F10ff87cE91954a99bf4E022",
+                "0xa2Aeb0e28fB73E5a5DBC348C3debA4b72bE26DC9",
+                "0x79C185EDEAb72626427D50274E5CA3d697dD6A5c"
+            ],
+            "8453": [
+                "0xF75584eF6673aD213a685a1B58Cc0330B8eA22Cf",
+                "0x4Fe93ebC4Ce6Ae4f81601cC7Ce7139023919E003",
+                "0xbedFAC7488DCcAAFdD66d1D7D56349780Fe0477e",
+                "0x80EbA3855878739F4710233A8a19d89Bdd2ffB8E",
+                "0x7d585B0e27BBb3D981b7757115EC11F47c476994",
+                "0xbF7773Ad9d1aBCC0a01981e3bff7E6408a775939",
+                "0xf0De2DaD7d10273d59ceA9aD7eDbB18070cA7105",
+                "0xC787596E969462abDb70813Be1FaE21C6e7DeD80",
+                "0x60E5cc50AbecFB82B50550cc402C79622D5180b3",
+                "0x7AB775FC8927EDebC0819447D75b4da0d2A44552"
+            ]
+        }
     }
 ]
