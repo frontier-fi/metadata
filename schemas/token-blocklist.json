@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/frontier-fi/metadata/main/schemas/token-blocklist.json",
+  "title": "Token blocklist",
+  "description": "Blocked token addresses per chain",
+  "type": "object",
+  "patternProperties": {
+    "^[0-9]+$": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^0x[a-fA-F0-9]{40}$"
+      },
+      "uniqueItems": true
+    }
+  },
+  "additionalProperties": false
+}

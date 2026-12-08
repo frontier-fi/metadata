@@ -85,3 +85,13 @@ Addresses can differ per chain, so list them under each chain ID, e.g.
 ```
 
 Add the logo to `aggregators/images` (square, at least 64x64).
+
+## Token blocklist
+
+Blocked token addresses are listed per chain ID in [tokens/blocklist.json](tokens/blocklist.json). Tokens in this list are excluded from SOR routing and marked disallowed (`isAllowed: false`) in the API and frontend.
+
+```json
+{
+    "1": ["0x1111111111111111111111111111111111111111"]
+}
+```

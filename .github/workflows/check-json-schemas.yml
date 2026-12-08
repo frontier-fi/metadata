@@ -58,3 +58,9 @@ jobs:
         with:
           schema: ./schemas/aggregators.json
           file: ./aggregators/index.json
+
+      - name: Validate token blocklist
+        uses: cardinalby/schema-validator-action@v3
+        with:
+          schema: ./schemas/token-blocklist.json
+          file: ./tokens/blocklist.json
