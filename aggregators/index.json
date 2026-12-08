@@ -95,5 +95,38 @@
         "addresses": {
             "8453": ["0x0729E2a4716d9f7dD17858d5d504426D228697f7"]
         }
+    },
+    {
+        "id": "aggregator_enso",
+        "name": "Enso",
+        "logo": "enso.png",
+        "url": "https://enso.build",
+        "addresses": {
+            "1": [
+                "0xF75584eF6673aD213a685a1B58Cc0330B8eA22Cf",
+                "0x4Fe93ebC4Ce6Ae4f81601cC7Ce7139023919E003",
+                "0xbedFAC7488DCcAAFdD66d1D7D56349780Fe0477e",
+                "0x80EbA3855878739F4710233A8a19d89Bdd2ffB8E",
+                "0x7d585B0e27BBb3D981b7757115EC11F47c476994",
+                "0xbF7773Ad9d1aBCC0a01981e3bff7E6408a775939",
+                "0x46d0fF229e0a0eA5c4DCc639Ce8f5Cf75967122d"
+            ],
+            "143": [
+                "0xCfBAa9Cfce952Ca4F4069874fF1Df8c05e37a3c7",
+                "0x0d14f7c957bd15f5Bec423F9b1B51E122D90Fc76",
+                "0xc6a85231F6F67d7Bf89f0B2e0C8Fe3Cc7c82Fe3b",
+                "0xbe0adcC42632df829eD70dfA40D488939D886ACf",
+                "0xBd1526Eef90712F875f9bf5BE7EF8Ddb4eBb2429"
+            ],
+            "8453": [
+                "0xF75584eF6673aD213a685a1B58Cc0330B8eA22Cf",
+                "0x4Fe93ebC4Ce6Ae4f81601cC7Ce7139023919E003",
+                "0xbedFAC7488DCcAAFdD66d1D7D56349780Fe0477e",
+                "0x80EbA3855878739F4710233A8a19d89Bdd2ffB8E",
+                "0x7d585B0e27BBb3D981b7757115EC11F47c476994",
+                "0xbF7773Ad9d1aBCC0a01981e3bff7E6408a775939",
+                "0xf0De2DaD7d10273d59ceA9aD7eDbB18070cA7105"
+            ]
+        }
     }
 ]
