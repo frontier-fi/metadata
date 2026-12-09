@@ -64,3 +64,9 @@ jobs:
         with:
           schema: ./schemas/token-blocklist.json
           file: ./tokens/blocklist.json
+
+      - name: Validate token overrides
+        uses: cardinalby/schema-validator-action@v3
+        with:
+          schema: ./schemas/token-overrides.json
+          file: ./tokens/overrides.json

@@ -95,3 +95,24 @@ Blocked token addresses are listed per chain ID in [tokens/blocklist.json](token
     "1": ["0x1111111111111111111111111111111111111111"]
 }
 ```
+
+## Token overrides
+
+Sparse per-chain token metadata overrides live in [tokens/overrides.json](tokens/overrides.json), with custom icons in `tokens/images/`. Tokens used in pools are discovered on-chain and enriched automatically from CoinGecko by the backend, and ERC4626 wrappers render their icons programmatically in the frontend from their underlying asset icon and protocol badge (`erc4626/index.json`). Only add an entry here when a token needs a custom icon, a CoinGecko ID override (or explicit `null` exclusion), a display name/symbol override, or pre-creation before any pool uses it.
+
+```json
+{
+    "1": {
+        "0x1111111111111111111111111111111111111111": {
+            "name": "Optional display name",
+            "symbol": "Optional display symbol",
+            "logo": "syzUSD.png",
+            "coingeckoId": "optional-coingecko-id-or-null"
+        }
+    }
+}
+```
+
+- `logo` can be a file name in `tokens/images/` or an `https://` URL.
+- `coingeckoId` can be a CoinGecko coin ID string (e.g. for Sepolia or bridged tokens missing from CoinGecko's platform map) or `null` to exclude a non-ERC4626 token from CoinGecko pricing. ERC4626 vaults are excluded from CoinGecko automatically unless a string `coingeckoId` is set here.
+- Listing an address (even with `{}`) pre-creates it in the backend via on-chain ERC20 metadata lookup.

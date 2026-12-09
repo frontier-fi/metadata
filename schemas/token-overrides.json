@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/frontier-fi/metadata/main/schemas/token-overrides.json",
+  "title": "Token overrides",
+  "description": "Sparse per-chain token metadata overrides (and pre-seeded tokens)",
+  "type": "object",
+  "patternProperties": {
+    "^[0-9]+$": {
+      "type": "object",
+      "patternProperties": {
+        "^0x[a-fA-F0-9]{40}$": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string",
+              "minLength": 1
+            },
+            "symbol": {
+              "type": "string",
+              "minLength": 1
+            },
+            "logo": {
+              "description": "Filename in tokens/images (e.g. syzUSD.png) or an https:// URL",
+              "type": "string",
+              "pattern": "^(https://.+|[A-Za-z0-9_.-]+\\.(png|svg|jpg|jpeg|webp))$"
+            },
+            "coingeckoId": {
+              "description": "Explicit CoinGecko coin ID, or null to exclude a non-ERC4626 token from CoinGecko",
+              "type": ["string", "null"],
+              "minLength": 1
+            },
+            "_comment": {
+              "description": "Optional human-readable note ignored by consumers",
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}
