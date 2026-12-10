@@ -19,6 +19,13 @@
       "icon": {
         "type": "string"
       },
+      "ringColor": {
+        "type": "string",
+        "pattern": "^#[0-9a-fA-F]{6}$"
+      },
+      "readMoreURL": {
+        "type": "string"
+      },
       "addresses": {
         "type": "object",
         "patternProperties": {
