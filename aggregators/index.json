@@ -75,7 +75,24 @@
         "logo": "relay.png",
         "url": "https://relay.link",
         "addresses": {
-            "8453": ["0x0729E2a4716d9f7dD17858d5d504426D228697f7"]
+            "1": [
+                "0x0729E2a4716d9f7dD17858d5d504426D228697f7",
+                "0x5567954cD026CEbFE486062cb75848e0f1c12E58",
+                "0xb92fe925DC43a0ECdE6c8b1a2709c170Ec4fFf4f",
+                "0xCcC88a9d1B4ED6b0EABA998850414b24f1c315bE"
+            ],
+            "143": [
+                "0x0729E2a4716d9f7dD17858d5d504426D228697f7",
+                "0x5567954cD026CEbFE486062cb75848e0f1c12E58",
+                "0xb92fe925DC43a0ECdE6c8b1a2709c170Ec4fFf4f",
+                "0xCcC88a9d1B4ED6b0EABA998850414b24f1c315bE"
+            ],
+            "8453": [
+                "0x0729E2a4716d9f7dD17858d5d504426D228697f7",
+                "0x5567954cD026CEbFE486062cb75848e0f1c12E58",
+                "0xb92fe925DC43a0ECdE6c8b1a2709c170Ec4fFf4f",
+                "0xCcC88a9d1B4ED6b0EABA998850414b24f1c315bE"
+            ]
         }
     },
     {
@@ -127,6 +144,57 @@
         "url": "https://fastlane.xyz",
         "addresses": {
             "143": ["0xD32EdF6642D917DbBE7B8BF8e5d6F5df6a9FFF58"]
+        }
+    },
+    {
+        "id": "aggregator_openocean",
+        "name": "OpenOcean",
+        "logo": "openocean.png",
+        "url": "https://openocean.finance",
+        "addresses": {
+            "1": ["0x6352a56caadC4F1E25CD6c75970Fa768A3304e64", "0x70e003Cc4F8cc3f1320E1e7e266C97fE3672F9cf"],
+            "143": ["0x6352a56caadC4F1E25CD6c75970Fa768A3304e64", "0x07749429d3D9047a966B28a489500325bac9F1b6"],
+            "8453": ["0x6352a56caadC4F1E25CD6c75970Fa768A3304e64", "0xE46beC4B5473Af90C4d228686C3eAb9542151916"]
+        }
+    },
+    {
+        "id": "aggregator_squid",
+        "name": "Squid",
+        "logo": "squid.png",
+        "url": "https://squidrouter.com",
+        "addresses": {
+            "1": [
+                "0xce16F69375520ab01377ce7B88f5BA8C48F8D666",
+                "0xaD6Cea45f98444a922a2b4fE96b8C90F0862D2F4",
+                "0xD6C94698E5D8fA506d544d92AdE1436Dda7d933D"
+            ],
+            "143": ["0x2B4d4Cf15dAD79D3426D19674Bd237C1dc9144aa", "0x073e81D92bd8B39562106819D12346240606F04A"],
+            "8453": [
+                "0xce16F69375520ab01377ce7B88f5BA8C48F8D666",
+                "0xaD6Cea45f98444a922a2b4fE96b8C90F0862D2F4",
+                "0xD6C94698E5D8fA506d544d92AdE1436Dda7d933D"
+            ]
+        }
+    },
+    {
+        "id": "aggregator_binance_wallet",
+        "name": "Binance Wallet",
+        "logo": "binance-wallet.png",
+        "url": "https://web3.binance.com",
+        "addresses": {
+            "1": ["0xb300000b72DEAEb607a12d5f54773D1C19c7028d"],
+            "143": ["0xb300000b72DEAEb607a12d5f54773D1C19c7028d"],
+            "8453": ["0xb300000b72DEAEb607a12d5f54773D1C19c7028d"]
+        }
+    },
+    {
+        "id": "aggregator_swapkit",
+        "name": "SwapKit",
+        "logo": "swapkit.png",
+        "url": "https://swapkit.dev",
+        "addresses": {
+            "1": ["0x9025B8ff35Ca44f7018C3a37FE0f69e63DBb0743"],
+            "8453": ["0x9025B8ff35Ca44f7018C3a37FE0f69e63DBb0743"]
         }
     }
 ]
