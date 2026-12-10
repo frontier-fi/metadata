@@ -30,9 +30,21 @@
         "logo": "kyberswap.png",
         "url": "https://kyberswap.com",
         "addresses": {
-            "1": ["0x8F10B468b06c6FD214B65F87778827F7D113f996", "0x6131B5fae19EA4f9D964eAc0408E4408b66337b5"],
-            "143": ["0x8F10B468b06c6FD214B65F87778827F7D113f996", "0x6131B5fae19EA4f9D964eAc0408E4408b66337b5"],
-            "8453": ["0x8F10B468b06c6FD214B65F87778827F7D113f996", "0x6131B5fae19EA4f9D964eAc0408E4408b66337b5"]
+            "1": [
+                "0x8F10B468b06c6FD214B65F87778827F7D113f996",
+                "0x6131B5fae19EA4f9D964eAc0408E4408b66337b5",
+                "0x455C51505E90819aBdC691B98Aee6a11ED41d618"
+            ],
+            "143": [
+                "0x8F10B468b06c6FD214B65F87778827F7D113f996",
+                "0x6131B5fae19EA4f9D964eAc0408E4408b66337b5",
+                "0x455C51505E90819aBdC691B98Aee6a11ED41d618"
+            ],
+            "8453": [
+                "0x8F10B468b06c6FD214B65F87778827F7D113f996",
+                "0x6131B5fae19EA4f9D964eAc0408E4408b66337b5",
+                "0x455C51505E90819aBdC691B98Aee6a11ED41d618"
+            ]
         }
     },
     {
@@ -51,9 +63,9 @@
         "logo": "lifi.png",
         "url": "https://li.fi",
         "addresses": {
-            "1": ["0x1231DEB6f5749EF6cE6943a275A1D3E7486F4EaE"],
-            "143": ["0x026F252016A7C47CDEf1F05a3Fc9E20C92a49C37"],
-            "8453": ["0x1231DEB6f5749EF6cE6943a275A1D3E7486F4EaE"]
+            "1": ["0x1231DEB6f5749EF6cE6943a275A1D3E7486F4EaE", "0x8eEd5E28216C0Bc6F817df40Ae6CA11C2294CC1c"],
+            "143": ["0x026F252016A7C47CDEf1F05a3Fc9E20C92a49C37", "0xAF39813d05CB1667c91A830E634bD7C7274199Cf"],
+            "8453": ["0x1231DEB6f5749EF6cE6943a275A1D3E7486F4EaE", "0x8eEd5E28216C0Bc6F817df40Ae6CA11C2294CC1c"]
         }
     },
     {
@@ -188,9 +200,9 @@
         "logo": "binance-wallet.png",
         "url": "https://web3.binance.com",
         "addresses": {
-            "1": ["0xb300000b72DEAEb607a12d5f54773D1C19c7028d"],
+            "1": ["0xb300000b72DEAEb607a12d5f54773D1C19c7028d", "0x6aba0315493b7e6989041C91181337b662fB1b90"],
             "143": ["0xb300000b72DEAEb607a12d5f54773D1C19c7028d"],
-            "8453": ["0xb300000b72DEAEb607a12d5f54773D1C19c7028d"]
+            "8453": ["0xb300000b72DEAEb607a12d5f54773D1C19c7028d", "0x6aba0315493b7e6989041C91181337b662fB1b90"]
         }
     },
     {
@@ -201,6 +213,81 @@
         "addresses": {
             "1": ["0x9025B8ff35Ca44f7018C3a37FE0f69e63DBb0743"],
             "8453": ["0x9025B8ff35Ca44f7018C3a37FE0f69e63DBb0743"]
+        }
+    },
+    {
+        "id": "aggregator_bungee",
+        "name": "Bungee",
+        "logo": "bungee.png",
+        "url": "https://bungee.exchange",
+        "addresses": {
+            "1": [
+                "0x50c4E75a512F2A14A7b304787Adf79C4531A5909",
+                "0x50cFe7c1938dB66A1a6D2e86D36F39FBef3d5c4a",
+                "0x97caCa78AC2a94c67643d07843F85AFAa44a3ea5",
+                "0x3a23F943181408EAC424116Af7b7790c94Cb97a5"
+            ],
+            "143": [
+                "0x50c4E75a512F2A14A7b304787Adf79C4531A5909",
+                "0x50cFe7c1938dB66A1a6D2e86D36F39FBef3d5c4a",
+                "0x97caCa78AC2a94c67643d07843F85AFAa44a3ea5"
+            ],
+            "8453": [
+                "0x50c4E75a512F2A14A7b304787Adf79C4531A5909",
+                "0x50cFe7c1938dB66A1a6D2e86D36F39FBef3d5c4a",
+                "0x97caCa78AC2a94c67643d07843F85AFAa44a3ea5",
+                "0x3a23F943181408EAC424116Af7b7790c94Cb97a5"
+            ]
+        }
+    },
+    {
+        "id": "aggregator_metamask",
+        "name": "MetaMask",
+        "logo": "metamask.png",
+        "url": "https://portfolio.metamask.io",
+        "addresses": {
+            "1": ["0x881D40237659C251811CEC9c364ef91dC08D300C", "0x0439e60F02a8900a951603950d8D4527f400C3f1"],
+            "8453": ["0x9dDA6Ef3D919c9bC8885D5560999A3640431e8e6", "0xa20ECbC821fB54064aa7B5C6aC81173b8b34Df71"]
+        }
+    },
+    {
+        "id": "aggregator_definitive",
+        "name": "Definitive",
+        "logo": "definitive.png",
+        "url": "https://definitive.fi",
+        "addresses": {
+            "1": ["0x7957E5A88f0389997B352315e70aB20d77Ec410a", "0x5d00000873b6BF41539e6f5365B0Ff7d3c368f78"],
+            "143": ["0x7957E5A88f0389997B352315e70aB20d77Ec410a", "0x5d00000873b6BF41539e6f5365B0Ff7d3c368f78"],
+            "8453": ["0x7957E5A88f0389997B352315e70aB20d77Ec410a", "0x5d00000873b6BF41539e6f5365B0Ff7d3c368f78"]
+        }
+    },
+    {
+        "id": "aggregator_fx_protocol",
+        "name": "f(x) Protocol",
+        "logo": "fx-protocol.png",
+        "url": "https://fx.aladdin.club",
+        "addresses": {
+            "1": ["0x33636D49FbefBE798e15e7F356E8DBef543CC708"]
+        }
+    },
+    {
+        "id": "aggregator_beefy",
+        "name": "Beefy",
+        "logo": "beefy.png",
+        "url": "https://beefy.com",
+        "addresses": {
+            "1": ["0x5Cc9400FfB4Da168Cf271e912F589462C3A00d1F", "0x0000830DF56616D58976A12D19d283B40e25BEEF"],
+            "143": ["0x542Bf9f89c3Ba0edb7aE5EB4Cf582d349fCdC608", "0xBC4a342B0c057501E081484A2d24e576E854F823"],
+            "8453": ["0x6F19Da51d488926C007B9eBaa5968291a2eC6a63", "0x9F8c6a094434C6E6f5F2792088Bb4d2D5971DdCc"]
+        }
+    },
+    {
+        "id": "aggregator_hydrex",
+        "name": "Hydrex",
+        "logo": "hydrex.png",
+        "url": "https://hydrex.fi",
+        "addresses": {
+            "8453": ["0x599bFa1039C9e22603F15642B711D56BE62071f4"]
         }
     }
 ]
