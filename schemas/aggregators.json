@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://balancer.fi/aggregators.json",
+  "$id": "https://raw.githubusercontent.com/frontier-fi/metadata/main/schemas/aggregators.json",
   "title": "Aggregators",
   "description": "Swap aggregators and, per chain, their router, settlement, and vault-executor addresses",
   "type": "array",

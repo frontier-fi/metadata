@@ -49,6 +49,7 @@ type PoolMeta = {
     description?: string
     iconUrl?: string
 }
+```
 
 ## Aggregators
 

@@ -27,14 +27,12 @@ jobs:
           schema: ./schemas/pools.json
           file: ./pools/index.json
 
-      - uses: actions/checkout@v4
       - name: Validate featured pools
         uses: cardinalby/schema-validator-action@v3
         with:
           schema: ./schemas/featured-pools.json
           file: ./pools/featured.json
 
-      - uses: actions/checkout@v4
       - name: Validate pool tags
         uses: cardinalby/schema-validator-action@v3
         with:
