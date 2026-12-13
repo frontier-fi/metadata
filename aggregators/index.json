@@ -289,5 +289,16 @@
         "addresses": {
             "8453": ["0x599bFa1039C9e22603F15642B711D56BE62071f4"]
         }
+    },
+    {
+        "id": "aggregator_pendle",
+        "name": "Pendle",
+        "logo": "pendle.png",
+        "url": "https://pendle.finance",
+        "addresses": {
+            "1": ["0x888888888889758F76e7103c6CbF23ABbF58F946"],
+            "143": ["0x888888888889758F76e7103c6CbF23ABbF58F946"],
+            "8453": ["0x888888888889758F76e7103c6CbF23ABbF58F946"]
+        }
     }
 ]
