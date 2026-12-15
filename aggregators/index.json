@@ -53,8 +53,8 @@
         "logo": "cowswap.png",
         "url": "https://swap.cow.fi",
         "addresses": {
-            "1": ["0x9008D19f58AAbD9eD0D60971565AA8510560ab41"],
-            "8453": ["0x9008D19f58AAbD9eD0D60971565AA8510560ab41"]
+            "1": ["0x9008D19f58AAbD9eD0D60971565AA8510560ab41", "0x9da8B48441583a2b93e2eF8213aAD0EC0b392C69"],
+            "8453": ["0x9008D19f58AAbD9eD0D60971565AA8510560ab41", "0x9da8B48441583a2b93e2eF8213aAD0EC0b392C69"]
         }
     },
     {
@@ -75,7 +75,7 @@
         "url": "https://0x.org",
         "addresses": {
             "1": ["0x0000000000001fF3684f28c67538d4D072C22734", "0xDef1C0ded9bec7F1a1670819833240f027b25EfF"],
-            "143": ["0x0000000000001fF3684f28c67538d4D072C22734"],
+            "143": ["0x0000000000001fF3684f28c67538d4D072C22734", "0x031D28683fFc9936903a31670bC618b8Bc9b65dD"],
             "8453": ["0x0000000000001fF3684f28c67538d4D072C22734", "0xDef1C0ded9bec7F1a1670819833240f027b25EfF"]
         }
     },
@@ -84,7 +84,7 @@
         "name": "Dirol",
         "logo": "dirol.png",
         "addresses": {
-            "143": ["0x646462f4d0168A94fE1884c8ae82148a3618A18d"]
+            "143": ["0x646462f4d0168A94fE1884c8ae82148a3618A18d", "0x452Ab7008BB0193E889C5D5c2BDb891AA8591447"]
         }
     },
     {
@@ -97,7 +97,8 @@
                 "0x0729E2a4716d9f7dD17858d5d504426D228697f7",
                 "0x5567954cD026CEbFE486062cb75848e0f1c12E58",
                 "0xb92fe925DC43a0ECdE6c8b1a2709c170Ec4fFf4f",
-                "0xCcC88a9d1B4ED6b0EABA998850414b24f1c315bE"
+                "0xCcC88a9d1B4ED6b0EABA998850414b24f1c315bE",
+                "0x195627f03fE2668d65c763CD39eeC45B1D76c8ee"
             ],
             "143": [
                 "0x0729E2a4716d9f7dD17858d5d504426D228697f7",
@@ -109,7 +110,8 @@
                 "0x0729E2a4716d9f7dD17858d5d504426D228697f7",
                 "0x5567954cD026CEbFE486062cb75848e0f1c12E58",
                 "0xb92fe925DC43a0ECdE6c8b1a2709c170Ec4fFf4f",
-                "0xCcC88a9d1B4ED6b0EABA998850414b24f1c315bE"
+                "0xCcC88a9d1B4ED6b0EABA998850414b24f1c315bE",
+                "0x195627f03fE2668d65c763CD39eeC45B1D76c8ee"
             ]
         }
     },
@@ -129,7 +131,8 @@
                 "0x46d0fF229e0a0eA5c4DCc639Ce8f5Cf75967122d",
                 "0x66a6dA113AeE7cc1682e41599fFC2d2f492FaB88",
                 "0x24654fF626B73B276c846459d0bD83ef9271B166",
-                "0x21c056a4578f36dAF7A7c0181eCa93e53EB75e6A"
+                "0x21c056a4578f36dAF7A7c0181eCa93e53EB75e6A",
+                "0xC914A663837Eb21c5a650716E015659686597E55"
             ],
             "143": [
                 "0xCfBAa9Cfce952Ca4F4069874fF1Df8c05e37a3c7",
@@ -258,7 +261,11 @@
         "addresses": {
             "1": ["0x7957E5A88f0389997B352315e70aB20d77Ec410a", "0x5d00000873b6BF41539e6f5365B0Ff7d3c368f78"],
             "143": ["0x7957E5A88f0389997B352315e70aB20d77Ec410a", "0x5d00000873b6BF41539e6f5365B0Ff7d3c368f78"],
-            "8453": ["0x7957E5A88f0389997B352315e70aB20d77Ec410a", "0x5d00000873b6BF41539e6f5365B0Ff7d3c368f78"]
+            "8453": [
+                "0x7957E5A88f0389997B352315e70aB20d77Ec410a",
+                "0x5d00000873b6BF41539e6f5365B0Ff7d3c368f78",
+                "0x000000034714Cd2778c7FC0f284a89d1116171EE"
+            ]
         }
     },
     {
@@ -299,6 +306,73 @@
             "1": ["0x888888888889758F76e7103c6CbF23ABbF58F946"],
             "143": ["0x888888888889758F76e7103c6CbF23ABbF58F946"],
             "8453": ["0x888888888889758F76e7103c6CbF23ABbF58F946"]
+        }
+    },
+    {
+        "id": "aggregator_mayan",
+        "name": "Mayan",
+        "logo": "mayan.png",
+        "url": "https://mayan.finance",
+        "addresses": {
+            "1": ["0x3E07bE15370D8B12D80A159a7ef14B9e51869497"],
+            "143": ["0x3E07bE15370D8B12D80A159a7ef14B9e51869497"],
+            "8453": ["0x3E07bE15370D8B12D80A159a7ef14B9e51869497"]
+        }
+    },
+    {
+        "id": "aggregator_debridge",
+        "name": "deBridge",
+        "logo": "debridge.png",
+        "url": "https://debridge.com",
+        "addresses": {
+            "1": ["0x663DC15D3C1aC63ff12E45Ab68FeA3F0a883C251"],
+            "143": ["0x663DC15D3C1aC63ff12E45Ab68FeA3F0a883C251"],
+            "8453": ["0x663DC15D3C1aC63ff12E45Ab68FeA3F0a883C251"]
+        }
+    },
+    {
+        "id": "aggregator_krystal",
+        "name": "Krystal",
+        "logo": "krystal.png",
+        "url": "https://krystal.app",
+        "addresses": {
+            "8453": [
+                "0x6fD481970744F9Bc0044a81859FD92431a2Dd67D",
+                "0x0FB6e8EcD8ca55C79122F4E114fb46aFE1924089",
+                "0x27D5b5A907654Df396bBbe4979F868E76786001a",
+                "0xb4acbC082b5e7dEd571c98EE4257778a9D784B36"
+            ]
+        }
+    },
+    {
+        "id": "aggregator_vfat",
+        "name": "vfat",
+        "logo": "vfat.png",
+        "url": "https://vfat.io",
+        "addresses": {
+            "8453": ["0x6e0B070ddD8f92E62f46dfaF76354FAe6932C0F3"]
+        }
+    },
+    {
+        "id": "aggregator_arcadia",
+        "name": "Arcadia",
+        "logo": "arcadia.png",
+        "url": "https://arcadia.finance",
+        "addresses": {
+            "8453": [
+                "0x354dBBa1348985CC952c467b8ddaF5dD07590667",
+                "0xE07A9383AF8E0B1320419dFeF205bb9bA75f3Ef2",
+                "0x9EA47b9db58970Ab5Ea686a5CaC3e80ec652d755"
+            ]
+        }
+    },
+    {
+        "id": "aggregator_morpho",
+        "name": "Morpho",
+        "logo": "morpho.png",
+        "url": "https://morpho.org",
+        "addresses": {
+            "1": ["0x6566194141eefa99Af43Bb5Aa71460Ca2Dc90245", "0x4A6c312ec70E8747a587EE860a0353cd42Be0aE0"]
         }
     }
 ]
