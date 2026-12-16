@@ -61,50 +61,16 @@ jobs:
           schema: ./schemas/aggregators.json
           file: ./aggregators/index.json
 
-      - name: Open or update pull request
+      - name: Create pull request
         if: steps.changes.outputs.changed == 'true'
-        env:
-          GH_TOKEN: ${{ steps.app-token.outputs.token }}
-        run: |
-          branch="chore/sync-0x-settlers"
-          title="chore(aggregators): sync 0x Settler deployments"
-
-          main_sha=$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq '.object.sha')
-          file_sha=$(gh api "repos/$GITHUB_REPOSITORY/contents/aggregators/index.json?ref=main" --jq '.sha')
-          open=$(gh pr list --repo "$GITHUB_REPOSITORY" --base main --head "$branch" --state open --json number --jq '.[0].number // empty')
-
-          # Commit via the Contents API without custom author/committer so GitHub GPG-signs it as maxyz-actions[bot].
-          commit_signed() {
-            local target_branch="$1"
-            node -e '
-              const fs = require("fs");
-              process.stdout.write(JSON.stringify({
-                message: process.argv[1],
-                branch: process.argv[2],
-                sha: process.argv[3],
-                content: fs.readFileSync("aggregators/index.json").toString("base64"),
-              }));
-            ' "$title" "$target_branch" "$file_sha" \
-              | gh api -X PUT "repos/$GITHUB_REPOSITORY/contents/aggregators/index.json" --input - --jq '.commit.sha'
-          }
-
-          if [ -n "$open" ]; then
-            # Use a temporary staging ref so the open PR branch is never reset to main (which would auto-close the PR).
-            staging="${branch}-staging"
-            gh api -X DELETE "repos/$GITHUB_REPOSITORY/git/refs/heads/$staging" 2>/dev/null || true
-            gh api -X POST "repos/$GITHUB_REPOSITORY/git/refs" -f ref="refs/heads/$staging" -f sha="$main_sha" >/dev/null
-            trap 'gh api -X DELETE "repos/$GITHUB_REPOSITORY/git/refs/heads/$staging" 2>/dev/null || true' EXIT
-
-            signed_sha=$(commit_signed "$staging")
-            gh api -X PATCH "repos/$GITHUB_REPOSITORY/git/refs/heads/$branch" -f sha="$signed_sha" -F force=true >/dev/null
-            gh pr edit "$open" --repo "$GITHUB_REPOSITORY" --title "$title" --body-file /tmp/0x-settlers-summary.md --add-reviewer gosuto-inzasheru,zekraken-bot
-          else
-            if gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/$branch" >/dev/null 2>&1; then
-              gh api -X PATCH "repos/$GITHUB_REPOSITORY/git/refs/heads/$branch" -f sha="$main_sha" -F force=true >/dev/null
-            else
-              gh api -X POST "repos/$GITHUB_REPOSITORY/git/refs" -f ref="refs/heads/$branch" -f sha="$main_sha" >/dev/null
-            fi
-
-            commit_signed "$branch" >/dev/null
-            gh pr create --repo "$GITHUB_REPOSITORY" --base main --head "$branch" --title "$title" --body-file /tmp/0x-settlers-summary.md --reviewer gosuto-inzasheru,zekraken-bot
-          fi
+        uses: peter-evans/create-pull-request@197560e40247a4a511e4a792e6dbcfbcabd37b03 # v8.1.4
+        with:
+          token: ${{ steps.app-token.outputs.token }}
+          sign-commits: true
+          commit-message: 'chore(aggregators): sync 0x Settler deployments'
+          title: 'chore(aggregators): sync 0x Settler deployments'
+          branch: chore/sync-0x-settlers
+          delete-branch: true
+          body-path: /tmp/0x-settlers-summary.md
+          add-paths: aggregators/index.json
+          reviewers: gosuto-inzasheru,zekraken-bot
