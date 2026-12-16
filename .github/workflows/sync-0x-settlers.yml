@@ -1,0 +1,86 @@
+name: Sync 0x Settlers
+
+on:
+  schedule:
+    - cron: '17 6 * * *'
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: sync-0x-settlers
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    name: Sync 0x Settlers
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      # A pull request opened with GITHUB_TOKEN starts no workflows, so Check-JSON-Schemas
+      # would never run. One opened by the maxyz-actions app does.
+      - name: Generate GitHub App token
+        id: app-token
+        uses: actions/create-github-app-token@64ab729a6294000f5aa4a4bc0b73d1f32bc45510 # v3.3.0
+        with:
+          client-id: Iv23lin88uMBRaCQ5SzJ
+          private-key: ${{ secrets.MAXYZ_ACTIONS_PRIVATE_KEY }}
+          permission-contents: write
+          permission-pull-requests: write
+
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          token: ${{ steps.app-token.outputs.token }}
+
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
+        with:
+          node-version: '22'
+
+      - name: Sync 0x Settler addresses
+        env:
+          DRPC_API_KEY: ${{ secrets.DRPC_API_KEY }}
+        run: node scripts/sync-0x-settlers.mjs --summary-file /tmp/0x-settlers-summary.md
+
+      - name: Check for changes
+        id: changes
+        run: |
+          if git diff --quiet aggregators/index.json; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Format aggregators/index.json
+        if: steps.changes.outputs.changed == 'true'
+        run: npx --yes prettier@3 --write aggregators/index.json
+
+      - name: Validate aggregators schema
+        if: steps.changes.outputs.changed == 'true'
+        uses: cardinalby/schema-validator-action@v3
+        with:
+          schema: ./schemas/aggregators.json
+          file: ./aggregators/index.json
+
+      - name: Open or update pull request
+        if: steps.changes.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
+        run: |
+          branch="chore/sync-0x-settlers"
+          title="chore(aggregators): sync 0x Settler deployments"
+          bot_id=$(gh api /users/maxyz-actions%5Bbot%5D --jq '.id')
+
+          git config user.name "maxyz-actions[bot]"
+          git config user.email "${bot_id}+maxyz-actions[bot]@users.noreply.github.com"
+
+          git checkout -B "$branch"
+          git add aggregators/index.json
+          git commit -m "$title"
+          git push --force origin "HEAD:refs/heads/$branch"
+
+          open=$(gh pr list --repo "$GITHUB_REPOSITORY" --base main --head "$branch" --state open --json number --jq '.[0].number // empty')
+          if [ -n "$open" ]; then
+            gh pr edit "$open" --repo "$GITHUB_REPOSITORY" --title "$title" --body-file /tmp/0x-settlers-summary.md --add-reviewer gosuto-inzasheru,zekraken-bot
+          else
+            gh pr create --repo "$GITHUB_REPOSITORY" --base main --head "$branch" --title "$title" --body-file /tmp/0x-settlers-summary.md --reviewer gosuto-inzasheru,zekraken-bot
+          fi

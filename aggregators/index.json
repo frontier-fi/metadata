@@ -142,7 +142,8 @@
                 "0xBd1526Eef90712F875f9bf5BE7EF8Ddb4eBb2429",
                 "0x8C2A814789649Fe0F10ff87cE91954a99bf4E022",
                 "0xa2Aeb0e28fB73E5a5DBC348C3debA4b72bE26DC9",
-                "0x79C185EDEAb72626427D50274E5CA3d697dD6A5c"
+                "0x79C185EDEAb72626427D50274E5CA3d697dD6A5c",
+                "0xC914A663837Eb21c5a650716E015659686597E55"
             ],
             "8453": [
                 "0xF75584eF6673aD213a685a1B58Cc0330B8eA22Cf",
@@ -154,7 +155,8 @@
                 "0xf0De2DaD7d10273d59ceA9aD7eDbB18070cA7105",
                 "0xC787596E969462abDb70813Be1FaE21C6e7DeD80",
                 "0x60E5cc50AbecFB82B50550cc402C79622D5180b3",
-                "0x7AB775FC8927EDebC0819447D75b4da0d2A44552"
+                "0x7AB775FC8927EDebC0819447D75b4da0d2A44552",
+                "0xC914A663837Eb21c5a650716E015659686597E55"
             ]
         }
     },
@@ -250,6 +252,7 @@
         "url": "https://portfolio.metamask.io",
         "addresses": {
             "1": ["0x881D40237659C251811CEC9c364ef91dC08D300C", "0x0439e60F02a8900a951603950d8D4527f400C3f1"],
+            "143": ["0x962287c9d5B8a682389E61edAE90ec882325d08b", "0x44ed9B74F4fE2b0975c2B5121B0E906dA6ce4A48"],
             "8453": ["0x9dDA6Ef3D919c9bC8885D5560999A3640431e8e6", "0xa20ECbC821fB54064aa7B5C6aC81173b8b34Df71"]
         }
     },
@@ -314,9 +317,9 @@
         "logo": "mayan.png",
         "url": "https://mayan.finance",
         "addresses": {
-            "1": ["0x3E07bE15370D8B12D80A159a7ef14B9e51869497"],
-            "143": ["0x3E07bE15370D8B12D80A159a7ef14B9e51869497"],
-            "8453": ["0x3E07bE15370D8B12D80A159a7ef14B9e51869497"]
+            "1": ["0x3E07bE15370D8B12D80A159a7ef14B9e51869497", "0x337685fdaB40D39bd02028545a4FfA7D287cC3E2"],
+            "143": ["0x3E07bE15370D8B12D80A159a7ef14B9e51869497", "0x337685fdaB40D39bd02028545a4FfA7D287cC3E2"],
+            "8453": ["0x3E07bE15370D8B12D80A159a7ef14B9e51869497", "0x337685fdaB40D39bd02028545a4FfA7D287cC3E2"]
         }
     },
     {
@@ -325,9 +328,21 @@
         "logo": "debridge.png",
         "url": "https://debridge.com",
         "addresses": {
-            "1": ["0x663DC15D3C1aC63ff12E45Ab68FeA3F0a883C251"],
-            "143": ["0x663DC15D3C1aC63ff12E45Ab68FeA3F0a883C251"],
-            "8453": ["0x663DC15D3C1aC63ff12E45Ab68FeA3F0a883C251"]
+            "1": [
+                "0x663DC15D3C1aC63ff12E45Ab68FeA3F0a883C251",
+                "0xE7351Fd770A37282b91D153Ee690B63579D6dd7f",
+                "0x8a0C79F5532f3b2a16AD1E4282A5DAF81928a824"
+            ],
+            "143": [
+                "0x663DC15D3C1aC63ff12E45Ab68FeA3F0a883C251",
+                "0xE7351Fd770A37282b91D153Ee690B63579D6dd7f",
+                "0x8a0C79F5532f3b2a16AD1E4282A5DAF81928a824"
+            ],
+            "8453": [
+                "0x663DC15D3C1aC63ff12E45Ab68FeA3F0a883C251",
+                "0xE7351Fd770A37282b91D153Ee690B63579D6dd7f",
+                "0x8a0C79F5532f3b2a16AD1E4282A5DAF81928a824"
+            ]
         }
     },
     {
@@ -372,7 +387,9 @@
         "logo": "morpho.png",
         "url": "https://morpho.org",
         "addresses": {
-            "1": ["0x6566194141eefa99Af43Bb5Aa71460Ca2Dc90245", "0x4A6c312ec70E8747a587EE860a0353cd42Be0aE0"]
+            "1": ["0x6566194141eefa99Af43Bb5Aa71460Ca2Dc90245", "0x4A6c312ec70E8747a587EE860a0353cd42Be0aE0"],
+            "143": ["0x82b684483e844422FD339df0b67b3B111F02c66E", "0x725AB8CAd931BCb80Fdbf10955a806765cCe00e5"],
+            "8453": ["0x6BFd8137e702540E7A42B74178A4a49Ba43920C4", "0xb98c948CFA24072e58935BC004a8A7b376AE746A"]
         }
     }
 ]
