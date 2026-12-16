@@ -61,26 +61,16 @@ jobs:
           schema: ./schemas/aggregators.json
           file: ./aggregators/index.json
 
-      - name: Open or update pull request
+      - name: Create pull request
         if: steps.changes.outputs.changed == 'true'
-        env:
-          GH_TOKEN: ${{ steps.app-token.outputs.token }}
-        run: |
-          branch="chore/sync-0x-settlers"
-          title="chore(aggregators): sync 0x Settler deployments"
-          bot_id=$(gh api /users/maxyz-actions%5Bbot%5D --jq '.id')
-
-          git config user.name "maxyz-actions[bot]"
-          git config user.email "${bot_id}+maxyz-actions[bot]@users.noreply.github.com"
-
-          git checkout -B "$branch"
-          git add aggregators/index.json
-          git commit -m "$title"
-          git push --force origin "HEAD:refs/heads/$branch"
-
-          open=$(gh pr list --repo "$GITHUB_REPOSITORY" --base main --head "$branch" --state open --json number --jq '.[0].number // empty')
-          if [ -n "$open" ]; then
-            gh pr edit "$open" --repo "$GITHUB_REPOSITORY" --title "$title" --body-file /tmp/0x-settlers-summary.md --add-reviewer gosuto-inzasheru,zekraken-bot
-          else
-            gh pr create --repo "$GITHUB_REPOSITORY" --base main --head "$branch" --title "$title" --body-file /tmp/0x-settlers-summary.md --reviewer gosuto-inzasheru,zekraken-bot
-          fi
+        uses: peter-evans/create-pull-request@197560e40247a4a511e4a792e6dbcfbcabd37b03 # v8.1.4
+        with:
+          token: ${{ steps.app-token.outputs.token }}
+          sign-commits: true
+          commit-message: 'chore(aggregators): sync 0x Settler deployments'
+          title: 'chore(aggregators): sync 0x Settler deployments'
+          branch: chore/sync-0x-settlers
+          delete-branch: true
+          body-path: /tmp/0x-settlers-summary.md
+          add-paths: aggregators/index.json
+          reviewers: gosuto-inzasheru,zekraken-bot
