@@ -208,10 +208,10 @@
         }
     },
     {
-        "id": "aggregator_openocean",
-        "name": "OpenOcean",
-        "logo": "openocean.png",
-        "url": "https://openocean.finance",
+        "id": "aggregator_de1",
+        "name": "De¹",
+        "logo": "de1.png",
+        "url": "https://de1.ai",
         "addresses": {
             "1": ["0x6352a56caadC4F1E25CD6c75970Fa768A3304e64", "0x70e003Cc4F8cc3f1320E1e7e266C97fE3672F9cf"],
             "143": ["0x6352a56caadC4F1E25CD6c75970Fa768A3304e64", "0x07749429d3D9047a966B28a489500325bac9F1b6"],
