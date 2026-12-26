@@ -9,18 +9,21 @@
                 "0x111117Da07CD15dD3D6E0919d3503Fec3242ca11",
                 "0x111116056aD60f0f4Fb52d60852F9acD2fAFCA11",
                 "0x111111125421cA6dc452d289314280a0f8842A65",
-                "0x1111111254EEB25477B68fb85Ed929f73A960582"
+                "0x1111111254EEB25477B68fb85Ed929f73A960582",
+                "0x2f00007aA800286E002F7600a500cD924D00d359"
             ],
             "143": [
                 "0x111117Da07CD15dD3D6E0919d3503Fec3242ca11",
                 "0x111116056aD60f0f4Fb52d60852F9acD2fAFCA11",
-                "0x111111125421cA6dc452d289314280a0f8842A65"
+                "0x111111125421cA6dc452d289314280a0f8842A65",
+                "0x2f00007aA800286E002F7600a500cD924D00d359"
             ],
             "8453": [
                 "0x111117Da07CD15dD3D6E0919d3503Fec3242ca11",
                 "0x111116056aD60f0f4Fb52d60852F9acD2fAFCA11",
                 "0x111111125421cA6dc452d289314280a0f8842A65",
-                "0x1111111254EEB25477B68fb85Ed929f73A960582"
+                "0x1111111254EEB25477B68fb85Ed929f73A960582",
+                "0x2f00007aA800286E002F7600a500cD924D00d359"
             ]
         }
     },
@@ -33,17 +36,20 @@
             "1": [
                 "0x8F10B468b06c6FD214B65F87778827F7D113f996",
                 "0x6131B5fae19EA4f9D964eAc0408E4408b66337b5",
-                "0x455C51505E90819aBdC691B98Aee6a11ED41d618"
+                "0x455C51505E90819aBdC691B98Aee6a11ED41d618",
+                "0x6868D319c8c9A78F7d39DC3602C5c917315132D7"
             ],
             "143": [
                 "0x8F10B468b06c6FD214B65F87778827F7D113f996",
                 "0x6131B5fae19EA4f9D964eAc0408E4408b66337b5",
-                "0x455C51505E90819aBdC691B98Aee6a11ED41d618"
+                "0x455C51505E90819aBdC691B98Aee6a11ED41d618",
+                "0x6868D319c8c9A78F7d39DC3602C5c917315132D7"
             ],
             "8453": [
                 "0x8F10B468b06c6FD214B65F87778827F7D113f996",
                 "0x6131B5fae19EA4f9D964eAc0408E4408b66337b5",
-                "0x455C51505E90819aBdC691B98Aee6a11ED41d618"
+                "0x455C51505E90819aBdC691B98Aee6a11ED41d618",
+                "0x6868D319c8c9A78F7d39DC3602C5c917315132D7"
             ]
         }
     },
@@ -63,9 +69,21 @@
         "logo": "lifi.png",
         "url": "https://li.fi",
         "addresses": {
-            "1": ["0x1231DEB6f5749EF6cE6943a275A1D3E7486F4EaE", "0x8eEd5E28216C0Bc6F817df40Ae6CA11C2294CC1c"],
-            "143": ["0x026F252016A7C47CDEf1F05a3Fc9E20C92a49C37", "0xAF39813d05CB1667c91A830E634bD7C7274199Cf"],
-            "8453": ["0x1231DEB6f5749EF6cE6943a275A1D3E7486F4EaE", "0x8eEd5E28216C0Bc6F817df40Ae6CA11C2294CC1c"]
+            "1": [
+                "0x1231DEB6f5749EF6cE6943a275A1D3E7486F4EaE",
+                "0x8eEd5E28216C0Bc6F817df40Ae6CA11C2294CC1c",
+                "0xd9B2Da9C45b118e4e93A004FB1452bCDB6cC0E88"
+            ],
+            "143": [
+                "0x026F252016A7C47CDEf1F05a3Fc9E20C92a49C37",
+                "0xAF39813d05CB1667c91A830E634bD7C7274199Cf",
+                "0x765FAa0FFb5557c6CcE2Ea1097d50ACfD5f5C58c"
+            ],
+            "8453": [
+                "0x1231DEB6f5749EF6cE6943a275A1D3E7486F4EaE",
+                "0x8eEd5E28216C0Bc6F817df40Ae6CA11C2294CC1c",
+                "0x4DaC9d1769b9b304cb04741DCDEb2FC14aBdF110"
+            ]
         }
     },
     {
@@ -215,7 +233,11 @@
         "addresses": {
             "1": ["0x6352a56caadC4F1E25CD6c75970Fa768A3304e64", "0x70e003Cc4F8cc3f1320E1e7e266C97fE3672F9cf"],
             "143": ["0x6352a56caadC4F1E25CD6c75970Fa768A3304e64", "0x07749429d3D9047a966B28a489500325bac9F1b6"],
-            "8453": ["0x6352a56caadC4F1E25CD6c75970Fa768A3304e64", "0xE46beC4B5473Af90C4d228686C3eAb9542151916"]
+            "8453": [
+                "0x6352a56caadC4F1E25CD6c75970Fa768A3304e64",
+                "0xE46beC4B5473Af90C4d228686C3eAb9542151916",
+                "0xdE1111111166bA8608eaD8f835284079722c05D7"
+            ]
         }
     },
     {
@@ -289,9 +311,24 @@
         "logo": "metamask.png",
         "url": "https://portfolio.metamask.io",
         "addresses": {
-            "1": ["0x881D40237659C251811CEC9c364ef91dC08D300C", "0x0439e60F02a8900a951603950d8D4527f400C3f1"],
-            "143": ["0x962287c9d5B8a682389E61edAE90ec882325d08b", "0x44ed9B74F4fE2b0975c2B5121B0E906dA6ce4A48"],
-            "8453": ["0x9dDA6Ef3D919c9bC8885D5560999A3640431e8e6", "0xa20ECbC821fB54064aa7B5C6aC81173b8b34Df71"]
+            "1": [
+                "0x881D40237659C251811CEC9c364ef91dC08D300C",
+                "0x0439e60F02a8900a951603950d8D4527f400C3f1",
+                "0x74de5d4FCbf63E00296fd95d33236B9794016631",
+                "0x9A47f3289794E9bbc6a3C571f6D96Ad4E7bAED16"
+            ],
+            "143": [
+                "0x962287c9d5B8a682389E61edAE90ec882325d08b",
+                "0x44ed9B74F4fE2b0975c2B5121B0E906dA6ce4A48",
+                "0xFB00D4EA6f3f0d0b4A57b32378075Df408F2aaBA",
+                "0xEb80680C816304d8622CD430C0CA1519b05b53d7"
+            ],
+            "8453": [
+                "0x9dDA6Ef3D919c9bC8885D5560999A3640431e8e6",
+                "0xa20ECbC821fB54064aa7B5C6aC81173b8b34Df71",
+                "0x0a2854Fbbd9B3Ef66F17d47284E7f899b9509330",
+                "0xA5c1Ce365ddb5a91ff466774ec4bDF8f97cb9f55"
+            ]
         }
     },
     {
@@ -428,6 +465,102 @@
             "1": ["0x6566194141eefa99Af43Bb5Aa71460Ca2Dc90245", "0x4A6c312ec70E8747a587EE860a0353cd42Be0aE0"],
             "143": ["0x82b684483e844422FD339df0b67b3B111F02c66E", "0x725AB8CAd931BCb80Fdbf10955a806765cCe00e5"],
             "8453": ["0x6BFd8137e702540E7A42B74178A4a49Ba43920C4", "0xb98c948CFA24072e58935BC004a8A7b376AE746A"]
+        }
+    },
+    {
+        "id": "aggregator_bitget_wallet",
+        "name": "Bitget Wallet",
+        "logo": "bitget-wallet.png",
+        "url": "https://web3.bitget.com",
+        "addresses": {
+            "1": ["0xBc1D9760bd6ca468CA9fB5Ff2CFbEAC35d86c973"],
+            "8453": ["0xBc1D9760bd6ca468CA9fB5Ff2CFbEAC35d86c973"]
+        }
+    },
+    {
+        "id": "aggregator_swaps_xyz",
+        "name": "Swaps.xyz",
+        "logo": "swaps-xyz.png",
+        "url": "https://swaps.xyz",
+        "addresses": {
+            "1": ["0x1b6257CAE4192e62B629eFCa21771be3D759183D", "0xa6f6e791C0152fb983162A216BFa9229e30896C6"],
+            "8453": ["0x0929222bC7Cc533aecC1ccFe9d9Bd6ecbB0CBF43", "0x6A75890a41CEb02CDB99942E6a555Eb81eA961Aa"]
+        }
+    },
+    {
+        "id": "aggregator_velora",
+        "name": "Velora",
+        "logo": "velora.png",
+        "url": "https://www.velora.xyz",
+        "addresses": {
+            "1": ["0x6A000F20005980200259B80c5102003040001068", "0x0000000000bbF5c5Fd284e657F01Bd000933C96D"],
+            "8453": ["0x6A000F20005980200259B80c5102003040001068", "0x0000000000bbF5c5Fd284e657F01Bd000933C96D"]
+        }
+    },
+    {
+        "id": "aggregator_rainbow",
+        "name": "Rainbow",
+        "logo": "rainbow.png",
+        "url": "https://rainbow.me",
+        "addresses": {
+            "1": ["0x00000000009726632680FB29d3F7A9734E3010E2"],
+            "143": ["0x00000000009726632680FB29d3F7A9734E3010E2"],
+            "8453": ["0x00000000009726632680FB29d3F7A9734E3010E2"]
+        }
+    },
+    {
+        "id": "aggregator_rango",
+        "name": "Rango",
+        "logo": "rango.png",
+        "url": "https://rango.exchange",
+        "addresses": {
+            "1": ["0x69460570c93f9DE5E2edbC3052bf10125f0Ca22d"],
+            "143": ["0x69460570c93f9DE5E2edbC3052bf10125f0Ca22d"],
+            "8453": ["0x69460570c93f9DE5E2edbC3052bf10125f0Ca22d"]
+        }
+    },
+    {
+        "id": "aggregator_dzap",
+        "name": "DZap",
+        "logo": "dzap.png",
+        "url": "https://dzap.io",
+        "addresses": {
+            "1": ["0xF708e11A7C94abdE8f6217B13e6fE39C8b9cC0a6"],
+            "8453": ["0xF708e11A7C94abdE8f6217B13e6fE39C8b9cC0a6"]
+        }
+    },
+    {
+        "id": "aggregator_symbiosis",
+        "name": "Symbiosis",
+        "logo": "symbiosis.png",
+        "url": "https://symbiosis.finance",
+        "addresses": {
+            "1": ["0xf621Fb08BBE51aF70e7E0F4EA63496894166Ff7F", "0x5523985926Aa12BA58DC5Ad00DDca99678D7227E"],
+            "143": ["0xcE8f24A58D85eD5c5A6824f7be1F8d4711A0eb4C", "0x5523985926Aa12BA58DC5Ad00DDca99678D7227E"],
+            "8453": ["0x691df9C4561d95a4a726313089c8536dd682b946", "0x8097f0B9f06C27AF9579F75762F971D745bb222F"]
+        }
+    },
+    {
+        "id": "aggregator_uniswapx",
+        "name": "UniswapX",
+        "logo": "uniswapx.png",
+        "url": "https://x.uniswap.org",
+        "addresses": {
+            "1": [
+                "0x00000011F84B9aa48e5f8aA8B9897600006289Be",
+                "0x0000000015757c461808EA25Eb309638B62681cf",
+                "0x6000da47483062A0D734Ba3dc7576Ce6A0B645C4"
+            ],
+            "8453": ["0x000000001Ec5656dcdB24D90DFa42742738De729"]
+        }
+    },
+    {
+        "id": "aggregator_akka",
+        "name": "Akka",
+        "logo": "akka.png",
+        "url": "https://akka.finance",
+        "addresses": {
+            "1": ["0x0B00004Ccc39408Fa289e9F6853BFE4eac3E52c8"]
         }
     }
 ]
